@@ -1,6 +1,5 @@
 Welcome to the Weekly-Nerd wiki!
 
-* [Beschrijving](#beschrijving)
-* [Beschrijving](#beschrijving)
-* [Beschrijving](#beschrijving)
-* [Beschrijving](#beschrijving)
+* [Weekly nerds](#weekly-nerd)
+* [Weekly mingle](#weekly-mingle)
+* [Artikelen](#artikelen)
