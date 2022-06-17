@@ -1,5 +1,5 @@
 Welcome to the Weekly-Nerd wiki!
 
-* [Weekly nerds](#weekly-nerd)
-* [Weekly mingle](#weekly-mingle)
+* [Weekly nerds](Weekly-nerd)
+* [Weekly mingle](Weekly-mingle)
 * [Artikelen](Artikelen)
