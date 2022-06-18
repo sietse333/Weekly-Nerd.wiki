@@ -64,12 +64,57 @@ In a world of javascript frameworks and over-engineered websites embrace the sim
 
 ## Bram van Damme
 
+Cascade is an algorithm that declares a winner from a group of competitors.
+
+Origin of declaration: highest to lowest
+
+Origin with higher priority has an higher importance
+
+Context for normal rules the outer context wins
+
+Element attached styles everything in the style attribute will win
+
+You can slice up styles in several layers. The cascade will define the order by appearance
+
+Max 1 anonymous layer
+
+external css files can be converted to layers
+
+Decleration with the highest specificity wins
+
+Order of appearance means the last one in the declaration wins
 
 ## Fenna
 
+Oud CMD student
+
+werkte bij Build in Amsterdam
+
+Toegankelijkheid is heel belangrijk. Op bepaalde plekken kan het zelfs strafbaar zijn om een geen toegankelijke website te hebben
+
+Websites die niet toegankelijkheid
+
+Escape voor overlays
+
+Preferred reduced motion
+
+sliders op tabs animeren
+
+Tekst toevoegen op buttons zodat screen readers het kunnen lezen
 
 ## Nils Binder
 
+css wizard
+
+9elements
+
+Making accessible websites with modern web design
+
+Liet zien hoe je met typografie kan werken doormiddel van een demo in codepen.
+
+Counter-reset en counter-increment
+
+https://codepen.io/enbee81/pen/dypOZqP?editors=1100
 
 ## Krijn
 
