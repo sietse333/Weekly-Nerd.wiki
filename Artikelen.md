@@ -62,5 +62,53 @@ De drie belangrijkste stukjes informatie zijn:
 
 Dat is heel simpel. Windows heeft een ingebouwde screenreader genaamd verteller. Al zet je het aan krijg je een menu die exact uitlegt wat het kan en de verschillende key commands. Apple heeft ook zoiets in het toegankelijkheid menu. Maar er zijn uiteraard ook andere opties. Ik heb een project afgelegd met een slecht ziende vrouw en zei gebruikte JAWS. JAWS is wel heel duur dus dat kan soms wat moeilijk zijn om mee te testen.
 
+## Css counters
 
+### Wat is het?
+
+Met CSS-tellers kan je het uiterlijk van de inhoud aanpassen op basis van de locatie in een document. U kunt tellers bijvoorbeeld gebruiken om de kopjes in een webpagina automatisch te nummeren, of om de nummering op geordende lijsten te wijzigen. Tellers zijn eigenlijk variabelen die worden onderhouden door CSS waarvan de waarden kunnen worden verhoogd of verlaagd door CSS-regels die bijhouden hoe vaak ze worden gebruikt. U kunt uw eigen benoemde tellers definiëren en u kunt ook de list-itemteller manipuleren die standaard wordt gemaakt voor alle geordende lijsten.
+
+### Hoe gebruik je het?
+
+Om een ​​teller te gebruiken moet deze eerst worden geïnitialiseerd op een waarde met de counter-reset eigenschap. De waarde van de teller kan dan worden verhoogd of verlaagd met behulp van de counter-increment eigenschap. De huidige waarde van een teller wordt weergegeven met de functie counters(), meestal binnen een eigenschap van een pseudo-element content property.
+
+Hieronder zetten we een teller met de naam section van de standaardwaarde (0)
+
+```
+counter-reset: section;
+```
+
+Je kan ook meerdere tellers initialiseren, waarbij je optioneel voor elk een beginwaarde kunt opgeven. Hieronder initialiseren we de secties topic tellers naar de standaardwaarde, en de pageteller naar 3.
+
+```
+counter-reset: section page 3 topic;
+```
+
+Eenmaal geïnitialiseerd, kan de waarde van een teller worden verhoogd of verlaagd met counter-increment. De volgende declaratie zou bijvoorbeeld de section teller op elke h3 tag met één verhogen.
+
+```
+h3::before {
+  counter-increment: section;
+}
+```
+De waarde van een teller kan worden weergegeven met de functie counter() in een content eigenschap.
+
+```
+h3::before {
+  counter-increment: section;                 /* Increment the value of section counter by 1 */
+  content: "Section " counter(section) ": ";  /* Display counter value in default style (decimal) */
+}
+```
+
+Het resultaat hiervan is:
+```
+1 One
+  1 Nested one
+  2 Nested two
+2 Two
+  1 Nested one
+  2 Nested two
+  3 Nested three
+3 Three
+```
 
