@@ -1,4 +1,4 @@
-## TypeScript
+# TypeScript
 
 Sommige talen laten programma's met fouten helemaal niet toe. Fouten in code detecteren zonder deze uit te voeren, wordt statische controle genoemd . Bepalen wat een fout is en wat niet is gebaseerd op het soort waarden waarop wordt gewerkt. Dit staat bekend als statische typecontrole.
 
@@ -36,7 +36,7 @@ Dit is super handig in teamverband. Al werk je met ze 6e in hetzelfde verband is
 
 Ik hoop in mijn stage ook met TypeScript te werken want dit is volgens mij heel handig al heb je het onder de knie
 
-## Screenreaders
+# Screenreaders
 
 ### Wat is een screenreader
 
@@ -62,7 +62,7 @@ De drie belangrijkste stukjes informatie zijn:
 
 Dat is heel simpel. Windows heeft een ingebouwde screenreader genaamd verteller. Al zet je het aan krijg je een menu die exact uitlegt wat het kan en de verschillende key commands. Apple heeft ook zoiets in het toegankelijkheid menu. Maar er zijn uiteraard ook andere opties. Ik heb een project afgelegd met een slecht ziende vrouw en zei gebruikte JAWS. JAWS is wel heel duur dus dat kan soms wat moeilijk zijn om mee te testen.
 
-## Css counters
+# Css counters
 
 ### Wat is het?
 
