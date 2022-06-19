@@ -118,3 +118,11 @@ Het resultaat hiervan is:
 3 Three
 ```
 
+## Bronnen
+
+Gavin Ligthart -Label A
+Nils Binder -9elements
+Leonie Watson
+Simons, B. (2019, 27 juni). Testen met een screenreader. AnySurfer. Geraadpleegd op 19 juni 2022, van https://www.anysurfer.be/nl/documentatie/artikels/detail/testen-met-een-screenreader
+
+
