@@ -1,6 +1,12 @@
 # TypeScript
 
+### Wat is het? 
+
+TypeScript is een superset van JavaScript, wat betekent dat het alle functionaliteit van JavaScript bevat en er extra lagen aan toevoegt. TypeScript biedt de gebruiker meer controle over zijn code in de vorm van typeannotaties, interfaces en klassen.
+
 Sommige talen laten programma's met fouten helemaal niet toe. Fouten in code detecteren zonder deze uit te voeren, wordt statische controle genoemd . Bepalen wat een fout is en wat niet is gebaseerd op het soort waarden waarop wordt gewerkt. Dit staat bekend als statische typecontrole.
+
+### Hoe gebruik je het?
 
 TypeScript controleert een programma op fouten voordat het wordt uitgevoerd en doet dit op basis van het soort waarden. 
 Het is een statische typecontrole. Hier onder is een voorbeeld van een fout die TypeScript zal vinden. 
