@@ -61,3 +61,6 @@ De drie belangrijkste stukjes informatie zijn:
 ### Hoe test ik het?
 
 Dat is heel simpel. Windows heeft een ingebouwde screenreader genaamd verteller. Al zet je het aan krijg je een menu die exact uitlegt wat het kan en de verschillende key commands. Apple heeft ook zoiets in het toegankelijkheid menu. Maar er zijn uiteraard ook andere opties. Ik heb een project afgelegd met een slecht ziende vrouw en zei gebruikte JAWS. JAWS is wel heel duur dus dat kan soms wat moeilijk zijn om mee te testen.
+
+
+
