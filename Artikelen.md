@@ -121,8 +121,20 @@ Het resultaat hiervan is:
 ## Bronnen
 
 Gavin Ligthart -Label A
+
 Nils Binder -9elements
+
 Leonie Watson
+
 Simons, B. (2019, 27 juni). Testen met een screenreader. AnySurfer. Geraadpleegd op 19 juni 2022, van https://www.anysurfer.be/nl/documentatie/artikels/detail/testen-met-een-screenreader
 
+Alles over screenreaders. (2021, 23 augustus). Welkom bij Toegankelijk Online. Geraadpleegd op 19 juni 2022, van https://toegankelijkonline.nl/artikelen/alles-over-screenreaders#:%7E:text=Een%20screenreader%20werkt%2C%20door%20de,gebruiker%20de%20tekst%20kan%20lezen.
+
+Wikipedia contributors. (2022, 28 mei). TypeScript. Wikipedia. Geraadpleegd op 19 juni 2022, van https://en.wikipedia.org/wiki/TypeScript
+
+JavaScript With Syntax For Types. (z.d.). Typescript. Geraadpleegd op 19 juni 2022, van https://www.typescriptlang.org/
+
+CSS Counters. (z.d.). W3schools. Geraadpleegd op 19 juni 2022, van https://www.w3schools.com/css/css_counters.asp
+
+Using CSS counters - CSS: Cascading Style Sheets | MDN. (2022, 10 juni). Mozilla. Geraadpleegd op 19 juni 2022, van https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Counter_Styles/Using_CSS_counters
 
