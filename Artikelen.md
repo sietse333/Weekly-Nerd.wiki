@@ -70,7 +70,7 @@ Met CSS-tellers kan je het uiterlijk van de inhoud aanpassen op basis van de loc
 
 ### Hoe gebruik je het?
 
-Om een ​​teller te gebruiken moet deze eerst worden geïnitialiseerd op een waarde met de counter-reset eigenschap. De waarde van de teller kan dan worden verhoogd of verlaagd met behulp van de counter-increment eigenschap. De huidige waarde van een teller wordt weergegeven met de functie counters(), meestal binnen een eigenschap van een pseudo-element content property.
+Om een ​​teller te gebruiken moet deze eerst worden geïnitialiseerd op een waarde met de counter-reset eigenschap. De waarde van de teller kan dan worden verhoogd of verlaagd met behulp van de counter-increment eigenschap. De huidige waarde van een teller wordt weergegeven met de functie counter() of counters(), meestal binnen een eigenschap van een pseudo-element content property. Het verschil tussen counter() en counters() is dat de counters() functie wordt gebruikt wanneer de telling voor geneste niveaus de telling van bovenliggende niveaus moet bevatten.
 
 Hieronder zetten we een teller met de naam section van de standaardwaarde (0)
 
@@ -91,7 +91,7 @@ h3::before {
   counter-increment: section;
 }
 ```
-De waarde van een teller kan worden weergegeven met de functie counter() in een content eigenschap.
+De waarde van een teller kan worden weergegeven met de functie counter() of counters() in een content eigenschap.
 
 ```
 h3::before {
