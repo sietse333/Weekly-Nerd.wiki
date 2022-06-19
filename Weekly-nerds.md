@@ -138,6 +138,32 @@ Veel mensen vinden de features die jij in je project zet ingewikkeld of snappen 
 
 ## Aaron Gustafson
 
+Works at Microsoft
+
+Chasing screen sizes is a fools errand
+
+Treat your ideal scenario as an edge case
+
+Approach jour job with open eyes and empathy for others
+
+Graceful degredation
+
+Focus on what matters
+
+Write it out then read it back
+
+Look for semantics that support steps 1 and 2
+
+Think about how design can improve comprehension
+
+consider how your design choices impact the reading experience
+
+Think about the many different ways folks might interact
+
+Map the potential experiences
+
+Iterate
+
 ## Vitaly Friedman
 
 State of things:
@@ -229,3 +255,23 @@ Blind people can speed up the screen reader to x6 because they are used to it.
 
 
 ## Rian Rietveld
+
+Designing for cognitive disabilities
+
+Permanent disabilities:
+
+Autism, ADHD, Dyslexia and anxiety
+
+Temporary disabilities:
+
+Lack of sleep, bad mood, Loud environment, Not being able to read well because of suroundings and hangover
+
+Explain icons always use an alt
+
+Animations might be overloading for some people. Give the option to turn it off
+
+Make text as readable as possible
+
+Let information be as visible as possible
+
+Calling people can be scary so give an alternative
