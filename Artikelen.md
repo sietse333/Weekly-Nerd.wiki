@@ -25,3 +25,13 @@ let a = (4
 ')' expected
 ```
 
+In TypeScript kan je variabelen ook een vaste waarde geven zodat er niet iets anders gebruikt kan worden.
+
+```
+Var naam:string = 'Sietse'
+const hobbies:string[] = ['gamen', 'muziek', 'Lezen']
+
+```
+Dit is super handig in teamverband. Al werk je met ze 6e in hetzelfde verband is het bijna logisch dat je je variabelen soms verkeerd krijgt. Nu hoef je alleen je muis erop te houden en het zal je precies laten zien wat TypeScript verwacht. Of al maak je wel een fout krijg je gelijk in je editor al te zien wat je fout hebt gedaan. 
+
+Ik hoop in mijn stage ook met TypeScript te werken want dit is volgens mij heel handig al heb je het onder de knie
